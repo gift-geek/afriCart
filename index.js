@@ -18,7 +18,7 @@ const productRouter = require("./routes/productRoute")
 const userRouter = require("./routes/userRoute")
 const orderItemRouter = require("./routes/orderItemsRoute")
 const orderRouter = require("./routes/orderRoute")
-mongoose.connect(local_url)
+mongoose.connect(live_url)
 .then(()=>console.log("MongoDB connection successful"))
 .catch(err=>console.log( err));
 
